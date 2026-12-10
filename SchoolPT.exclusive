@@ -1,0 +1,27 @@
+# Simple calculator
+
+a = float(input('Введите первое число: '))
+b = float(input('Введите второе число: '))
+
+print('Что вы хотите сделать?')
+print('1 - умножение')
+print('2 - деление')
+print('3 - сложение')
+print('4 - вычитание')
+
+choice = input('Введите 1, 2, 3 или 4: ')
+
+if choice == '1':
+    print('Результат:', a * b)
+elif choice == '2':
+    # на ноль делить нельзя
+    if b == 0:
+        print('На ноль делить нельзя')
+    else:
+        print('Результат:', a / b)
+elif choice == '3':
+    print('Результат:', a + b)
+elif choice == '4':
+    print('Результат:', a - b)
+else:
+    print('Такого действия нет')
